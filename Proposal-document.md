@@ -10,7 +10,7 @@ In the app, the main idea of this game will be present. A few things will be sig
 ### What will the app look like?
 The first screen you’ll be prompted with will be a log on screen, as you’ll need to log onto your Facebook account to get to a list of your friends. Then, you’ll see a menu where from you can start the game (a choice can be made between playing on one or two devices), read the rules and where there’s room for some future expansion.
  
-![Figure 1, login screen example](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/example.png)
+![Figure 1, login screen example](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/examples.png)
 
 Upon pressing the ‘start game’ button, a selection has to be made between playing on one or two devices. Playing on two devices will mean that the other player also has opened the app, logged on and selected the ‘two devices’ option. Both players will have to select the friend they are playing with (so the pool of mutual friends can be loaded, of which 24 will be selected to play with). From this pool of mutual friends, they have to select the person they want to be in-game, and then the game begins. The game will be played in a conventional manner, where the two players take turns asking each other questions, and the first one to guess the right person wins (guessing a wrong person will let you lose automatically). Note that, although connectivity between the devices will make the app more intuitive/interactive, it is not necessary for the core working of the game. As such, being able to connect the devices is something that will be looked into, but it’s not on the high-priority list.
 

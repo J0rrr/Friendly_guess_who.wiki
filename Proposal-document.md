@@ -13,17 +13,17 @@ The first screen you’ll be prompted with will be a log on screen (see figure 1
  
 ![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/examples.png)
 
-Upon pressing the ‘start game’ button, the app will ask you to select a character (which the other player has to guess). When you've selected one, a confirmation dialog-box will open, to make sure you've actually selected the character you want to be. Once that's done, the game starts and the device should be handed over to the other player. Now, the other player can ask a question and select the characters to be crossed off the list. Upon pressing the 'next turn' button, these characters will actually be removed from the list and the player can ask another question, select more characters etc. etc. (this way the amount of turns can be counted, a sound will be played upon pressing the next turn button to prevent cheating).
+Upon pressing the ‘start game’ button, the app will ask you to select a character (figure 2) (which the other player has to guess). When you've selected one, a confirmation dialog-box will open, to make sure you've actually selected the character you want to be (see figure 3). Once that's done, the game starts and the device should be handed over to the other player. Now, the other player can ask a question and select the characters to be crossed off the list. Upon pressing the 'next turn' button, these characters will actually be removed from the list and the player can ask another question, select more characters etc. etc. (this way the amount of turns can be counted, a sound will be played upon pressing the next turn button to prevent cheating) (see figure 4).
+
+![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/gameplay%20example%202.png)
+
+Figure 4, example of gameplay
  
 It is up to the players to decide whether to play on one or two devices. Playing on one device will result in a less conventional version of the game, where the players don’t take turns asking questions. Instead, two rounds of the game are played: one round where player 1 asks questions about player 2’s identity, and one round where it’s the other way round. In the end, the player who needed the smallest amount of questions (lowest score) to get to the answer, wins.
 
 If the game is played on two devices, two games can be started at the same time. The players both log in, select their opponent, choose their character and then switch phones to start the game. Now the players can take turns asking questions, the player who guesses the right character first, wins.
 
 Note that, although connectivity between the devices will make the app more intuitive/interactive, it is not necessary for the core working of the game. As such, being able to connect the devices is something that will be looked into, but it’s not on the high-priority list. 
-
-![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/gameplay%20example%202.png)
-
-Figure 4, example of gameplay
 
 ### Necessities for the app
 An obvious source of data for this app is Facebook. The mutual friends of the two players have to be loaded. Luckily, Facebook has a neat API and a large community using it, so no problems in retrieving this data arise yet. Aside from the Facebook friends, the app is completely standalone in the sense that nothing else is needed to play the game. The game relies completely on the real-life player to player interaction, and the app only needs to function as the games board. This will make the implementation of the app’s features fairly straightforward.

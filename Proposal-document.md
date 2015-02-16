@@ -44,4 +44,9 @@ When this is fully implemented and working correctly, the following parts could 
 
 * A way of connecting two devices, so both players don't have to play on one device
 * A leaderboard, showing statistics about finished matches
-	
+
+Below (figure 5) is a sketch of the activities necessary for the app, and their relations to each other.
+
+![](https://github.com/J0rrr/Friendly_guess_who/blob/master/images/IMG_20150216_220136.jpg)
+
+Figure 5, sketch of activities
